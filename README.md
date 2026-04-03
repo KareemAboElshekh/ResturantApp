@@ -51,5 +51,5 @@ Planned improvements:
 
 ---
 
-## 👨‍💻 Author
-**Kareem Abdallah**
+## 👨‍💻 Author                                                                     
+**Kareem Abdullah**
